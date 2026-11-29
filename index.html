@@ -1,0 +1,205 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>
+            TCP auf Constrained Devices? Das kann doch nur scheitern • Jürgen
+            Fitschen • ESE Kongress 2026
+        </title>
+        <link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css" />
+        <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css" />
+        <link
+            rel="stylesheet"
+            href="node_modules/reveal.js/dist/theme/white.css"
+        />
+        <link rel="stylesheet" href="styles/ssv.css" />
+    </head>
+    <body>
+        <div class="reveal">
+            <div class="slides">
+                <section>
+                    <section class="title center special">
+                        <h1>
+                            TCP auf Constrained Devices?<br />Das kann doch nur
+                            scheitern
+                        </h1>
+                        <p>Jürgen Fitschen - SSV Software Systems GmbH</p>
+                    </section>
+                    <section>
+                        <h2>Es war einmal ein IoT-System in 2017 ...</h2>
+                        <div
+                            data-svg="assets/iot-system.svg"
+                            data-steps="coaps|mqtts"
+                        ></div>
+                        <p>
+                            <em class="fragment">
+                                Sensor sendet nur manchmal?!<br />
+                            </em>
+                            <em class="fragment">
+                                Neue Konfigurationen werden nicht
+                                übernommen?!<br />
+                            </em>
+                            <em class="fragment">
+                                Batterie viel zu schnell leer?!
+                            </em>
+                        </p>
+                        <p class="fragment">
+                            <strong>➔ Unzufriedene Kunden</strong>
+                        </p>
+                    </section>
+                </section>
+                <section>
+                    <section class="center special">
+                        <h2>Das Sensornetz mit UDP, DTLS und CoAP</h2>
+                    </section>
+                    <section>
+                        <h2>
+                            Das Gateway übersetzt CoAP in MQTT
+                        </h2>
+                        <div
+                            data-svg="assets/layers-udp.svg"
+                            data-steps="Layer 2|Layer 3|Layer 4|Layer 5|Layer 6|Layer 7|Layer 9|Layer 10|Layer 11"
+                        ></div>
+                        <p>
+                            <em class="fragment">
+                                Starke Abhängigkeit zwischen Sensor, Gateway & Cloud<br />
+                            </em>
+                            <em class="fragment">
+                                Keine durchgehende Transportverschlüsselung<br />
+                            </em>
+                            <em class="fragment">
+                                Paketverlust wird nicht durch UDP kompensiert
+                            </em>
+                        </p>
+                        <p class="fragment">
+                            <strong>➔ Vielfältige Gründe für Unzuverlässigkeit</strong>
+                        </p>
+                    </section>
+                    <section>
+                        <h2>DTLS wiederholt verlorene Handshake-Nachrichten</h2>
+                        <div
+                            data-svg="assets/dtls.svg"
+                        ></div>
+                        <p class="fragment">
+                            Nach dem Verbindungsaufbau gibt es keine Retransmits
+                        </p>
+                    </section>
+                    <section>
+                        <h2>
+                            CoAP wiederholt bestätigungspflichtige Nachrichten
+                        </h2>
+                        <div
+                            data-svg="assets/coap.svg"
+                        ></div>
+                        <p class="fragment">
+                            <strong>NON</strong>-Nachrichten werden nicht wiederholt
+                        </p>
+                    </section>
+                </section>
+                <section>
+                    <section class="center special">
+                        <h2>TCP bündelt die Zustelllogik</h2>
+                    </section>
+                    <section>
+                        <h2>Der TCP-Header</h2>
+                        <div
+                            data-svg="assets/tcp-hdr.svg"
+                            data-steps="Layer 2|Layer 3|Layer 4|Layer 5"
+                        ></div>
+                    </section>
+                    <section>
+                        <h2>SYN, SYN-ACK und ACK bauen die Verbindung auf</h2>
+                        <div
+                            data-svg="assets/tcp-connect.svg"
+                        ></div>
+                    </section>
+                    <section>
+                        <h2>TCP wiederholt verlorene Bytes und liefert sie in Reihenfolge</h2>
+                        <div
+                            data-svg="assets/tcp-data.svg"
+                            data-steps="Layer 2|Layer 3|Layer 4|Layer 5|Layer 6|Layer 7|Layer 8"
+                        ></div>
+                    </section>
+                    <section>
+                        <h2>TLS reicht bis zur Cloud, der TCP-Proxy trennt die Strecken</h2>
+                        <div
+                            data-svg="assets/layers-tcp.svg"
+                        ></div>
+                    </section>
+                    <section>
+                        <h2>Mit TCP/TLS/MQTT ist unser ESP32-C6-Build 0,6% größer</h2>
+                        <div
+                            data-svg="assets/size.svg"
+                        ></div>
+                        <p class="fragment">Alternative TCP-Implementierung in Rust: 5.470B</p>
+                    </section>
+                </section>
+                <section>
+                    <section class="center special">
+                        <h2>Gutes Scheduling verlängert das Batterieleben</h2>
+                    </section>
+                    <section>
+                        <h2>Planbare RX-Fenster verkürzen die Empfangszeit</h2>
+                        <div
+                            data-svg="assets/slotting.svg"
+                            data-steps="Layer 2|Layer 3"
+                        ></div>
+                    </section>
+                    <section>
+                        <h2>
+                            Sensor und Gateway berechnen denselben Funkzeitpunkt und Kanal
+                        </h2>
+                        <div
+                            data-svg="assets/prng.svg"
+                        ></div>
+                    </section>
+                </section>
+                <section>
+                    <section class="center special">
+                        <h2>Fazit</h2>
+                    </section>
+                    <section>
+                        <h2>
+                            TCP gehört in die engere Auswahl für jedes IoT-Projekt
+                        </h2>
+                        <p class="fragment">
+                            TCP kann die Anwendung vereinfachen
+                        </p>
+                        <p class="fragment">
+                            Zusätzlicher Speicherbedarf ist meist nicht so enorm
+                        </p>
+                        <p class="fragment">
+                            Geschicktes RX-Scheduling spart viel Energie
+                        </p>
+                        <p>&nbsp;</p>
+                        <p class="fragment">
+                            Interesse am Code? Open Source ab Q2'27!<br />
+                            E-Mail: <a href="mailto:jfi@ssv-embedded.de">jfi@ssv-embedded.de</a><br />
+                            LinkedIn: <a href="https://www.linkedin.com/in/jürgen-fitschen-14a7a11bb/">Jürgen Fitschen</a><br />
+                            <img src="assets/linkedin.svg">
+                        </p>
+                    </section>
+                </section>
+            </div>
+        </div>
+
+        <script type="module">
+            import Reveal from "./node_modules/reveal.js/dist/reveal.mjs";
+            import SvgLayers from "./lib/svg-layers.js";
+            Reveal.initialize({
+                width: 1280,
+                height: 720,
+                transition: "slide",
+                transitionSpeed: "fast",
+                controls: false,
+                progress: false,
+                slideNumber: true,
+                hash: true,
+                center: false,
+                plugins: [SvgLayers()],
+                pdfSeparateFragments: false,
+            });
+        </script>
+    </body>
+</html>

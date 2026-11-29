@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="207mm"
+   height="54.599998mm"
+   viewBox="0 0 230.00012 60.666669"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="prng.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="0.94556516"
+     inkscape:cx="375.96563"
+     inkscape:cy="195.1214"
+     inkscape:window-width="1710"
+     inkscape:window-height="1046"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g20">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="-20"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       id="blue-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path1" />
+    </marker>
+    <marker
+       id="marker2"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path2" />
+    </marker>
+    <marker
+       id="marker3"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path3-4" />
+    </marker>
+    <marker
+       id="marker4"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path4" />
+    </marker>
+    <marker
+       id="marker5"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path5" />
+    </marker>
+    <marker
+       id="marker6"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path6" />
+    </marker>
+    <marker
+       id="green-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path7" />
+    </marker>
+    <marker
+       id="marker8"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path8" />
+    </marker>
+    <marker
+       id="marker9"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path9" />
+    </marker>
+    <marker
+       id="arrow"
+       viewBox="0 0 3 3"
+       refX="3"
+       refY="1.5"
+       markerWidth="2.3499999"
+       markerHeight="2.3499999"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path1-8" />
+    </marker>
+    <marker
+       id="marker2-3"
+       viewBox="0 0 3 3"
+       refX="3"
+       refY="1.5"
+       markerWidth="2.3499999"
+       markerHeight="2.3499999"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path2-5" />
+    </marker>
+    <marker
+       id="marker3-2"
+       viewBox="0 0 3 3"
+       refX="3"
+       refY="1.5"
+       markerWidth="2.3499999"
+       markerHeight="2.3499999"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path3" />
+    </marker>
+    <marker
+       id="marker4-2"
+       viewBox="0 0 3 3"
+       refX="3"
+       refY="1.5"
+       markerWidth="2.3499999"
+       markerHeight="2.3499999"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path4-6" />
+    </marker>
+    <marker
+       id="marker5-6"
+       viewBox="0 0 3 3"
+       refX="3"
+       refY="1.5"
+       markerWidth="2.3499999"
+       markerHeight="2.3499999"
+       markerUnits="userSpaceOnUse"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path5-7" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-30.000002,-20)">
+    <g
+       id="g70-9"
+       transform="translate(-72.749988,32.999996)">
+      <text
+         x="111.75"
+         y="46.82935"
+         id="text70"
+         style="color:#ffffff;font-size:5.09568px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#ffffff"><tspan
+           style="font-size:5.09568px;text-align:start;text-anchor:start"
+           id="tspan70">keine Retransmits</tspan></text>
+    </g>
+    <g
+       font-family="FreeSans, Arial, sans-serif"
+       text-anchor="middle"
+       fill="#143d77"
+       id="g20"
+       transform="matrix(1.1111115,0,0,1.1111115,69.999969,21.666666)">
+      <g
+         id="g1"
+         transform="translate(11.000038)">
+        <g
+           stroke="#143d77"
+           stroke-width="0.42"
+           fill="none"
+           stroke-linejoin="round"
+           id="g8">
+          <path
+             d="m 36,14 v 4 h 46.5 m -54,0 H 36"
+             id="path6-4" />
+          <g
+             marker-end="url(#arrow)"
+             id="g7">
+            <path
+               d="m 28.5,18 v 4"
+               id="path7-1" />
+            <path
+               d="m 82.5,18 v 4"
+               id="path8-7" />
+            <path
+               d="m 92,14 v 8"
+               id="path9-1" />
+            <path
+               d="m 28.5,34 v 6"
+               id="path10" />
+            <path
+               d="m 84.5,34 v 6"
+               id="path11" />
+          </g>
+        </g>
+        <circle
+           cx="36"
+           cy="18"
+           r="0.63"
+           id="circle8" />
+        <g
+           fill="#143d77"
+           id="g9">
+          <rect
+             x="4"
+             y="3"
+             width="64"
+             height="11"
+             rx="3.5"
+             id="rect8"
+             ry="3.5" />
+          <rect
+             x="76"
+             y="3"
+             width="32"
+             height="11"
+             rx="3.5"
+             id="rect9"
+             ry="3.5" />
+        </g>
+        <g
+           fill="#ffffff"
+           id="g11">
+          <text
+             x="36"
+             y="7.5"
+             font-size="3.5px"
+             id="text9">Beacon</text>
+          <text
+             x="36"
+             y="11.8"
+             font-size="2.9px"
+             id="text10">Beacon-Nummer + Gateway-Adresse</text>
+          <text
+             x="92"
+             y="9.75"
+             font-size="3.45px"
+             id="text11">Sensoradresse</text>
+        </g>
+        <g
+           fill="#dce4ee"
+           id="g12">
+          <rect
+             x="4"
+             y="22"
+             width="49"
+             height="12"
+             rx="3.5"
+             id="rect11"
+             ry="3.5" />
+          <rect
+             x="60"
+             y="22"
+             width="49"
+             height="12"
+             rx="3.5"
+             id="rect12"
+             ry="3.5" />
+        </g>
+        <text
+           x="28.5"
+           y="27.1"
+           font-size="3.3px"
+           id="text12">Pseudozufallsgenerator</text>
+        <text
+           x="28.5"
+           y="31.200001"
+           font-size="2.8px"
+           id="text13">Seed aus Beacon</text>
+        <text
+           x="84.5"
+           y="27.1"
+           font-size="3.3px"
+           id="text14">Pseudozufallsgenerator</text>
+        <text
+           x="84.5"
+           y="31.200001"
+           font-size="2.8px"
+           id="text15">Seed aus Beacon + Sensoradresse</text>
+        <g
+           fill="#c6e6bf"
+           id="g16">
+          <rect
+             x="4"
+             y="40"
+             width="49"
+             height="12.5"
+             rx="3.5"
+             id="rect15"
+             ry="3.5" />
+          <rect
+             x="60"
+             y="40"
+             width="49"
+             height="12.5"
+             rx="3.5"
+             id="rect16"
+             ry="3.5" />
+        </g>
+        <text
+           x="28.5"
+           y="44.950001"
+           font-size="3.35px"
+           id="text16">Kanalnummern</text>
+        <text
+           x="84.5"
+           y="44.950001"
+           font-size="3.35px"
+           id="text17">Delays ab Slotbeginn (ms)</text>
+        <g
+           font-family="monospace"
+           font-size="2.9px"
+           id="g19">
+          <text
+             x="28.5"
+             y="49.450001"
+             id="text18">[12, 18, 15, 24, 17, 20]</text>
+          <text
+             x="84.5"
+             y="49.450001"
+             id="text19">[ 6, 2, 5, 3, 7, 4]</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

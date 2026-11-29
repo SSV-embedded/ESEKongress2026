@@ -1,0 +1,782 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="207mm"
+   height="62.599998mm"
+   viewBox="0 0 230.00012 69.555557"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="size.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="3.4242025"
+     inkscape:cx="521.72733"
+     inkscape:cy="111.12077"
+     inkscape:window-width="1710"
+     inkscape:window-height="1046"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="-20"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       id="blue-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path1" />
+    </marker>
+    <marker
+       id="marker2"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path2" />
+    </marker>
+    <marker
+       id="marker3"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path3-4" />
+    </marker>
+    <marker
+       id="marker4"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path4" />
+    </marker>
+    <marker
+       id="marker5"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path5" />
+    </marker>
+    <marker
+       id="marker6"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path6" />
+    </marker>
+    <marker
+       id="green-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path7" />
+    </marker>
+    <marker
+       id="marker8"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path8" />
+    </marker>
+    <marker
+       id="marker9"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path9" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-30.000002,-20)">
+    <text
+       x="213.29857"
+       y="27.331673"
+       class="tick"
+       text-anchor="end"
+       id="text3"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">Codegröße [KiB]</text>
+    <line
+       x1="82.723183"
+       y1="29.550186"
+       x2="82.723183"
+       y2="51.576859"
+       stroke="#a6b2c1"
+       id="line3"
+       style="stroke-width:0.293982" />
+    <text
+       x="82.723183"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text4"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">0</text>
+    <line
+       x1="94.593819"
+       y1="29.550186"
+       x2="94.593819"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line4"
+       style="stroke-width:0.293982" />
+    <text
+       x="94.593819"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text5"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">50</text>
+    <line
+       x1="106.46445"
+       y1="29.550186"
+       x2="106.46445"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line5"
+       style="stroke-width:0.293982" />
+    <text
+       x="106.46445"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text6"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">100</text>
+    <line
+       x1="118.33509"
+       y1="29.550186"
+       x2="118.33509"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line6"
+       style="stroke-width:0.293982" />
+    <text
+       x="118.33509"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text7"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">150</text>
+    <line
+       x1="130.20572"
+       y1="29.550186"
+       x2="130.20572"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line7"
+       style="stroke-width:0.293982" />
+    <text
+       x="130.20572"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text8"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">200</text>
+    <line
+       x1="142.07635"
+       y1="29.550186"
+       x2="142.07635"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line8"
+       style="stroke-width:0.293982" />
+    <text
+       x="142.07635"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text9"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">250</text>
+    <line
+       x1="153.9454"
+       y1="29.550186"
+       x2="153.9454"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line9"
+       style="stroke-width:0.293982" />
+    <text
+       x="153.9454"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text10"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">300</text>
+    <line
+       x1="165.81604"
+       y1="29.550186"
+       x2="165.81604"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line10"
+       style="stroke-width:0.293982" />
+    <text
+       x="165.81604"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text11"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">350</text>
+    <line
+       x1="177.68668"
+       y1="29.550186"
+       x2="177.68668"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line11"
+       style="stroke-width:0.293982" />
+    <text
+       x="177.68668"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text12"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">400</text>
+    <line
+       x1="189.55731"
+       y1="29.550186"
+       x2="189.55731"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line12"
+       style="stroke-width:0.293982" />
+    <text
+       x="189.55731"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text13"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">450</text>
+    <line
+       x1="201.42795"
+       y1="29.550186"
+       x2="201.42795"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line13"
+       style="stroke-width:0.293982" />
+    <text
+       x="201.42795"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text14"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">500</text>
+    <line
+       x1="213.29857"
+       y1="29.550186"
+       x2="213.29857"
+       y2="51.576859"
+       stroke="#dce3eb"
+       id="line14"
+       style="stroke-width:0.293982" />
+    <text
+       x="213.29857"
+       y="54.904633"
+       class="tick"
+       text-anchor="middle"
+       id="text15"
+       style="font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#4c5d71;stroke-width:0.293982">550</text>
+    <text
+       x="60.379574"
+       y="35.730335"
+       class="variant"
+       text-anchor="start"
+       id="text16"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">CoAP + DTLS</text>
+    <rect
+       x="82.723183"
+       y="31.293306"
+       width="91.276772"
+       height="6.9724731"
+       rx="0"
+       fill="#11686c"
+       id="rect16"
+       style="stroke-width:0.293981;fill:#5d37a2" />
+    <text
+       x="123.54102"
+       y="36.972393"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.14116px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text17"
+       transform="scale(1.0393717,0.9621197)">OS, WiFi, Drivers,...</text>
+    <rect
+       x="173.63834"
+       y="31.310457"
+       width="22.723234"
+       height="6.9724727"
+       rx="0"
+       fill="#5452a3"
+       id="rect17"
+       style="stroke-width:0.293982;fill:#b92d3a" />
+    <text
+       x="184.04149"
+       y="35.58902"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text18"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="184.04149"
+         y="35.58902"
+         style="stroke-width:0.293982">DTLS</tspan></text>
+    <rect
+       x="195.98839"
+       y="31.304346"
+       width="10.023149"
+       height="6.9724727"
+       rx="0"
+       fill="#417590"
+       id="rect19"
+       style="stroke-width:0.293982;fill:#0b5cd5" />
+    <rect
+       x="205.86469"
+       y="31.293306"
+       width="1.8464217"
+       height="6.9724727"
+       rx="0"
+       fill="#6f87c3"
+       id="rect22"
+       style="stroke-width:0.293982;fill:#d6a206" />
+    <rect
+       x="207.71111"
+       y="31.293306"
+       width="0.37976208"
+       height="6.9724727"
+       rx="0"
+       fill="#4d9d84"
+       id="rect23"
+       style="stroke-width:0.293982;fill:#228c3a" />
+    <text
+       x="210.19267"
+       y="35.730335"
+       class="total"
+       text-anchor="start"
+       id="text25"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">540.920 B</text>
+    <text
+       x="60.379574"
+       y="46.189045"
+       class="variant"
+       text-anchor="start"
+       id="text26"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">MQTT + TLS</text>
+    <rect
+       x="82.723183"
+       y="41.752014"
+       width="91.276772"
+       height="6.9724731"
+       rx="0"
+       fill="#11686c"
+       id="rect26"
+       style="stroke-width:0.293982;fill:#5d37a2" />
+    <text
+       x="117.96737"
+       y="47.84288"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.14116px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text27"
+       transform="scale(1.0393717,0.9621197)" />
+    <rect
+       x="173.63834"
+       y="41.769165"
+       width="20.723253"
+       height="6.9724731"
+       rx="0"
+       fill="#5452a3"
+       id="rect27"
+       style="stroke-width:0.293982;fill:#b92d3a" />
+    <text
+       x="183.22221"
+       y="46.047729"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text28">TLS</text>
+    <rect
+       x="194.4039"
+       y="41.763054"
+       width="13.192107"
+       height="6.9724727"
+       rx="0"
+       fill="#417590"
+       id="rect29"
+       style="stroke-width:0.293981;fill:#0b5cd5" />
+    <rect
+       x="207.50661"
+       y="41.752014"
+       width="0.92459744"
+       height="6.9724727"
+       rx="0"
+       fill="#6f87c3"
+       id="rect33"
+       style="stroke-width:0.293982;fill:#d6a206" />
+    <rect
+       x="208.43121"
+       y="41.752014"
+       width="0.42381543"
+       height="6.9724727"
+       rx="0"
+       fill="#4d9d84"
+       id="rect34"
+       style="stroke-width:0.293982;fill:#228c3a" />
+    <text
+       x="210.95645"
+       y="46.189045"
+       class="total"
+       text-anchor="start"
+       id="text36"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">544.214 B</text>
+    <text
+       x="60.379574"
+       y="63.144825"
+       class="head"
+       text-anchor="start"
+       id="text37"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">Programmteil</text>
+    <text
+       x="192.69809"
+       y="63.144825"
+       class="head"
+       text-anchor="end"
+       id="text38"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">CoAP + DTLS</text>
+    <text
+       x="228.51123"
+       y="63.144825"
+       class="head"
+       text-anchor="end"
+       id="text39"
+       style="font-weight:700;font-size:2.37698px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">MQTT + TLS</text>
+    <line
+       x1="60.379574"
+       y1="64.729485"
+       x2="229.62051"
+       y2="64.729485"
+       stroke="#c6d0dc"
+       id="line39"
+       style="stroke-width:0.293982" />
+    <rect
+       x="58.953388"
+       y="65.363342"
+       width="172.09329"
+       height="3.9616323"
+       rx="0.88194478"
+       fill="#f5f7fa"
+       id="rect39"
+       ry="0.88194478"
+       style="stroke-width:0.293982" />
+    <rect
+       x="60.379574"
+       y="66.314133"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#11686c"
+       id="rect40"
+       ry="0.58796316"
+       style="stroke-width:0.293982;fill:#5d37a2" />
+    <text
+       x="64.116356"
+       y="68.215721"
+       class="item"
+       text-anchor="start"
+       id="text40"
+       style="font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">OS, WiFi, Drivers, ...</text>
+    <text
+       x="192.69809"
+       y="68.215721"
+       class="number"
+       text-anchor="end"
+       id="text41"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">407.376B</text>
+    <text
+       x="228.51123"
+       y="68.215721"
+       class="number"
+       text-anchor="end"
+       id="text42"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">407.376 B</text>
+    <rect
+       x="60.379574"
+       y="70.434235"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#5452a3"
+       id="rect42"
+       ry="0.58796316"
+       style="stroke-width:0.293982;fill:#b92d3a" />
+    <text
+       x="64.024277"
+       y="72.335808"
+       class="item"
+       text-anchor="start"
+       id="text43"
+       style="font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">Mbed TLS und Kryptografie</text>
+    <text
+       x="192.69809"
+       y="72.335808"
+       class="number"
+       text-anchor="end"
+       id="text44"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">98.148B</text>
+    <text
+       x="228.51123"
+       y="72.335808"
+       class="number"
+       text-anchor="end"
+       id="text45"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">88.978 B</text>
+    <rect
+       x="58.953388"
+       y="73.603539"
+       width="172.09329"
+       height="3.9616323"
+       rx="0.88194478"
+       fill="#f5f7fa"
+       id="rect45"
+       ry="0.88194478"
+       style="stroke-width:0.293982" />
+    <rect
+       x="60.379574"
+       y="74.554329"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#8f4b30"
+       id="rect46"
+       ry="0.58796316"
+       style="stroke-width:0.293982" />
+    <rect
+       x="60.379574"
+       y="74.554329"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#417590"
+       id="rect48"
+       ry="0.58796316"
+       style="stroke-width:0.293982;fill:#0b5cd5" />
+    <text
+       x="64.024277"
+       y="76.455902"
+       class="item"
+       text-anchor="start"
+       id="text49"
+       style="font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">Netzwerk Stack inkl. TCP bzw. UDP</text>
+    <text
+       x="192.69809"
+       y="76.455902"
+       class="number"
+       text-anchor="end"
+       id="text50"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">40.808 B</text>
+    <text
+       x="228.51123"
+       y="76.455902"
+       class="number"
+       text-anchor="end"
+       id="text51"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">56.928 B</text>
+    <rect
+       x="58.953388"
+       y="81.843727"
+       width="172.09329"
+       height="3.9616323"
+       rx="0.88194478"
+       fill="#f5f7fa"
+       id="rect51"
+       ry="0.88194478"
+       style="stroke-width:0.293982" />
+    <rect
+       x="60.379574"
+       y="82.794525"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#657533"
+       id="rect52"
+       ry="0.58796316"
+       style="stroke-width:0.293982" />
+    <rect
+       x="60.379574"
+       y="78.523468"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#6f87c3"
+       id="rect60"
+       ry="0.58796316"
+       style="stroke-width:0.293982;fill:#d6a206" />
+    <text
+       x="64.024277"
+       y="80.425041"
+       class="item"
+       text-anchor="start"
+       id="text61"
+       style="font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">CoAP- bzw. MQTT-Bibliothek</text>
+    <text
+       x="192.69809"
+       y="80.425041"
+       class="number"
+       text-anchor="end"
+       id="text62"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">7.964 B</text>
+    <text
+       x="228.51123"
+       y="80.425041"
+       class="number"
+       text-anchor="end"
+       id="text63"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">3.988 B</text>
+    <rect
+       x="60.379574"
+       y="82.794525"
+       width="2.0600488"
+       height="2.0600488"
+       rx="0.58796316"
+       fill="#4d9d84"
+       id="rect64"
+       ry="0.58796316"
+       style="stroke-width:0.293982;fill:#228c3a" />
+    <text
+       x="64.024277"
+       y="84.696114"
+       class="item"
+       text-anchor="start"
+       id="text64"
+       style="font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">Anwendungscode</text>
+    <text
+       x="192.69809"
+       y="84.696114"
+       class="number"
+       text-anchor="end"
+       id="text65"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">1.638 B</text>
+    <text
+       x="228.51123"
+       y="84.696114"
+       class="number"
+       text-anchor="end"
+       id="text66"
+       style="font-weight:560;font-size:2.21851px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#172333;stroke-width:0.293982">1.828 B</text>
+    <text
+       x="123.54102"
+       y="47.502102"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.14116px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text19"
+       transform="scale(1.0393717,0.9621197)">OS, WiFi, Drivers,...</text>
+    <text
+       x="200.92702"
+       y="46.047729"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text20">Net</text>
+    <text
+       x="200.92703"
+       y="35.586002"
+       class="segment"
+       text-anchor="middle"
+       style="font-weight:650;font-size:2.06005px;font-family:Inter, system-ui, 'Segoe UI', sans-serif;font-variant-numeric:tabular-nums;fill:#ffffff;stroke-width:0.293982"
+       id="text21">Net</text>
+  </g>
+</svg>

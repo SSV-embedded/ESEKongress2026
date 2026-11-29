@@ -1,0 +1,97 @@
+.special.slide-background {
+    background: rgb(20, 61, 119);
+}
+
+.slide-background:after {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    font-size: 0.7em;
+    text-align: center;
+    line-height: 2.5em;
+    color: #fff;
+    background-color: rgb(20, 61, 119);
+    background-image: url(logo_ssv_white.svg);
+    background-repeat: no-repeat;
+    background-size: auto 80%;
+    background-position: left;
+    content: "TCP auf Constrained Devices? Das kann doch nur scheitern • Jürgen Fitschen • ESE Kongress 2026";
+}
+
+.reveal .slide-number {
+    padding: 0px 10px;
+    bottom: 0px;
+    right: 0px;
+    font-size: 0.7em;
+    line-height: 2.5em;
+    background: transparent;
+    font-family: "Source Sans Pro", Helvetica, sans-serif;
+}
+
+.title.slide-background:after {
+    content: "";
+}
+
+.reveal {
+    font-size: 28px;
+}
+
+.reveal h1 {
+    font-size: 2em;
+    text-transform: none;
+}
+
+.reveal h2 {
+    font-size: 1.2em;
+    text-transform: none;
+}
+
+.reveal h3 {
+    font-size: 1em;
+    text-transform: none;
+    text-align: left;
+}
+
+.reveal img {
+    max-height: none;
+}
+
+.reveal code {
+    font-size: 0.8em;
+}
+
+.reveal .nm {
+    margin: 0px;
+}
+
+.reveal .ls {
+    text-align: left;
+}
+
+.reveal .rs {
+    text-align: right;
+}
+
+.r-stack pre {
+    margin: 5px 0px 20px 0px;
+}
+
+.reveal .slides section .fragment.highlight-green.visible {
+    color: #42a62aff;
+}
+
+.reveal .slides section .fragment.highlight-blue.visible {
+    color: #f3971dff;
+}
+
+.container {
+    display: flex;
+}
+.col {
+    flex: 1;
+}
+
+table {
+    font-size: 0.75em;
+}

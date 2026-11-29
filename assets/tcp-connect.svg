@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="207mm"
+   height="44.900002mm"
+   viewBox="0 0 230.00001 49.888896"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="tcp-connect.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.6170361"
+     inkscape:cx="406.60811"
+     inkscape:cy="191.39956"
+     inkscape:window-width="1710"
+     inkscape:window-height="1046"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="-20"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       id="blue-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path1" />
+    </marker>
+    <marker
+       id="marker2"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path2" />
+    </marker>
+    <marker
+       id="marker3"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path3-4" />
+    </marker>
+    <marker
+       id="marker4"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path4" />
+    </marker>
+    <marker
+       id="marker5"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path5" />
+    </marker>
+    <marker
+       id="marker6"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path6" />
+    </marker>
+    <marker
+       id="green-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path7" />
+    </marker>
+    <marker
+       id="marker8"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path8" />
+    </marker>
+    <marker
+       id="marker9"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path9" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-30.000002,-20)">
+    <text
+       x="104.77657"
+       y="24.938055"
+       id="text19-0"
+       style="color:#ffffff;font-size:4.93889px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;fill-opacity:1">Client</text>
+    <g
+       id="g39"
+       transform="translate(10.144699,-2.7676792)">
+      <text
+         x="176.8553"
+         y="27.767679"
+         id="text36"
+         style="color:#ffffff;font-size:4.93889px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;fill-opacity:1">Server</text>
+    </g>
+    <text
+       x="-50.653015"
+       y="194.1044"
+       transform="rotate(-90)"
+       id="text20-5"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111"><tspan
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+         id="tspan22-3">Timeout</tspan></text>
+    <path
+       style="fill:none;stroke:#143d77;stroke-width:0.44111;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 189,42 h 2 l 0.0527,16.7793 h -2"
+       id="path23-8"
+       sodipodi:nodetypes="cccc" />
+    <g
+       id="path34-2-6"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 105,34.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path17" />
+      <g
+         id="g2">
+        <g
+           id="path14"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 186.83148,35 -1.9078,1.102775 v -2.20555 z"
+             id="path15" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 184.77734,33.642578 v 2.714844 L 187.125,35 Z m 0.29297,0.509766 1.4668,0.847656 -1.4668,0.847656 z"
+             id="path16" />
+        </g>
+      </g>
+    </g>
+    <text
+       x="146.14075"
+       y="33.811508"
+       font-size="2.94444px"
+       id="text37-4"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif'"
+         id="tspan37-3">Flags = SYN | SEQ = x</tspan></text>
+    <g
+       id="path3"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 115,41.779297 v 0.441406 h 72.125 v -0.441406 z"
+         id="path19" />
+      <g
+         id="g18">
+        <path
+           style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+           d="m 113.83203,40.521484 -0.31055,0.310547 1.16797,1.167969 -1.16797,1.167969 0.31055,0.310547 1.16797,-1.167969 1.16797,1.167969 0.31055,-0.310547 L 115.31055,42 116.47852,40.832031 116.16797,40.521484 115,41.689453 Z"
+           id="path18" />
+      </g>
+    </g>
+    <text
+       x="146.14075"
+       y="40.811508"
+       font-size="2.94444px"
+       id="text3"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif'"
+         id="tspan3">Flags = SYN+ACK | SEQ = y | ACK = x+1</tspan></text>
+    <g
+       id="path12"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#42a62a;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 106,58.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path23" />
+      <g
+         id="g20">
+        <g
+           id="path20"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#42a62a;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 105.16852,59 1.9078,-1.102775 v 2.20555 z"
+             id="path21" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#42a62a;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="M 107.22266,57.642578 104.875,59 l 2.34766,1.357422 z m -0.29297,0.509766 v 1.695312 L 105.46289,59 Z"
+             id="path22" />
+        </g>
+      </g>
+    </g>
+    <text
+       x="146.01546"
+       y="57.811508"
+       font-size="2.94444px"
+       id="text12"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#42a62a;fill-opacity:1;stroke-width:1.11111"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif';fill:#42a62a;fill-opacity:1"
+         id="tspan12">Flags = SYN+ACK | SEQ = y | ACK = x+1</tspan></text>
+    <g
+       id="path13"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 105,65.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path28" />
+      <g
+         id="g24">
+        <g
+           id="path25"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 186.83148,66 -1.9078,1.102775 v -2.20555 z"
+             id="path26" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 184.77734,64.642578 v 2.714844 L 187.125,66 Z m 0.29297,0.509766 1.4668,0.847656 -1.4668,0.847656 z"
+             id="path27" />
+        </g>
+      </g>
+    </g>
+    <text
+       x="146.14075"
+       y="64.811508"
+       font-size="2.94444px"
+       id="text13"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif'"
+         id="tspan13">Flags = ACK | SEQ = x+1 | ACK=y+1</tspan></text>
+    <path
+       d="M 105,28.000002 V 69.999996"
+       id="path10"
+       style="font-size:3.77px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.440972" />
+    <path
+       d="M 187,28.000002 V 69.999996"
+       id="path11"
+       style="font-size:3.77px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.440972" />
+  </g>
+</svg>

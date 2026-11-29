@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="207mm"
+   height="67.599998mm"
+   viewBox="0 0 230.00012 75.111112"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="coap.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.7104249"
+     inkscape:cx="327.69636"
+     inkscape:cy="197.3194"
+     inkscape:window-width="1710"
+     inkscape:window-height="1046"
+     inkscape:window-x="0"
+     inkscape:window-y="38"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="-20"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <marker
+       id="blue-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path1" />
+    </marker>
+    <marker
+       id="marker2"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path2" />
+    </marker>
+    <marker
+       id="marker3"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path3-4" />
+    </marker>
+    <marker
+       id="marker4"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path4" />
+    </marker>
+    <marker
+       id="marker5"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path5" />
+    </marker>
+    <marker
+       id="marker6"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#143d77"
+         id="path6" />
+    </marker>
+    <marker
+       id="green-arrow"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path7" />
+    </marker>
+    <marker
+       id="marker8"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path8" />
+    </marker>
+    <marker
+       id="marker9"
+       viewBox="0 0 3 3"
+       markerWidth="2.5999999"
+       markerHeight="2.5999999"
+       markerUnits="userSpaceOnUse"
+       refX="3"
+       refY="1.5"
+       orient="auto">
+      <path
+         d="M 0,0 3,1.5 0,3 Z"
+         fill="#42a62a"
+         id="path9" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-30.000002,-20)">
+    <g
+       id="g70-9"
+       transform="translate(-72.749988,32.999996)">
+      <text
+         x="111.75"
+         y="46.82935"
+         id="text70"
+         style="color:#ffffff;font-size:5.09568px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#ffffff"><tspan
+           style="font-size:5.09568px;text-align:start;text-anchor:start"
+           id="tspan70">keine Retransmits</tspan></text>
+    </g>
+    <g
+       id="g26"
+       transform="translate(-71.667111,-2.8296047)">
+      <text
+         x="176.8553"
+         y="27.767679"
+         id="text19-0"
+         style="color:#ffffff;font-size:4.93889px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;fill-opacity:1">Sensor</text>
+      <g
+         id="g21-8"
+         transform="matrix(0.65868039,0,0,0.65868039,106.47938,9.2156301)"
+         style="fill:#143d77;fill-opacity:1;stroke-width:1.51819">
+        <path
+           d="m 91.287867,26.04551 v -3.697709 a 0.9244275,0.9244275 0 0 0 -1.848855,0 v 3.697709 a 1.8488544,1.8488544 0 1 0 1.848855,0 z"
+           id="path19-4"
+           style="fill:#ffffff;fill-opacity:1;stroke:#143d77;stroke-width:0.590406;stroke-dasharray:none" />
+        <path
+           d="m 90.363439,23.918576 v 3.081423"
+           id="path20-0"
+           style="fill:#ffffff;fill-opacity:1;stroke:#143d77;stroke-width:0.590406;stroke-linecap:round;stroke-dasharray:none" />
+        <path
+           d="m 90.979299,27.615514 a 0.61628479,0.61628479 0 1 0 0,0.0015"
+           id="path21-4"
+           style="fill:#ffffff;fill-opacity:1;stroke:#143d77;stroke-width:0.590406;stroke-dasharray:none" />
+      </g>
+    </g>
+    <g
+       id="g40"
+       transform="translate(-70.01171,-3.7792759)">
+      <rect
+         x="222.98637"
+         y="61.647644"
+         width="8.7729836"
+         height="3.4833906"
+         rx="1.3943416"
+         id="rect1-1"
+         ry="1.3927772"
+         style="color:#ffffff;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.833753;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         transform="matrix(0.46616981,0,0,0.46669345,138.35321,-1.6596724)" />
+      <path
+         d="M 227.37287,61.647641 V 59.351338"
+         id="path2-20"
+         sodipodi:nodetypes="cc"
+         style="color:#ffffff;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.833753;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         transform="matrix(0.46616981,0,0,0.46669345,138.35321,-1.6596724)" />
+      <path
+         id="path11-4"
+         style="color:#ffffff;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.833753;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         d="m 227.37287,56.100019 a 3.1673055,3.1673053 0 0 1 3.1673,3.167305"
+         transform="matrix(0.46616981,0,0,0.46669345,138.35321,-1.6596724)" />
+      <path
+         id="path12-4"
+         style="color:#ffffff;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.833753;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         d="m 227.37287,57.390164 a 1.8771604,1.8771604 0 0 1 1.87716,1.87716"
+         transform="matrix(0.46616981,0,0,0.46669345,138.35321,-1.6596724)" />
+      <circle
+         style="fill:#143d77;fill-opacity:1;stroke-width:1.05053;stroke-dasharray:none"
+         id="path15-5"
+         cx="230.31491"
+         cy="63.389339"
+         r="0.36174855"
+         transform="matrix(0.46616981,0,0,0.46669345,138.35321,-1.6596724)" />
+      <circle
+         style="fill:#143d77;fill-opacity:1;stroke-width:1.05053;stroke-dasharray:none"
+         id="circle15-9"
+         cx="229.02477"
+         cy="63.389339"
+         r="0.36174855"
+         transform="matrix(0.46616981,0,0,0.46669345,138.35321,-1.6596724)" />
+      <g
+         id="g39"
+         transform="translate(81.357989,1.0148366)">
+        <text
+           x="176.8553"
+           y="27.767679"
+           id="text36"
+           style="color:#ffffff;font-size:4.93889px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;fill-opacity:1">Gateway</text>
+      </g>
+    </g>
+    <text
+       x="-75.263382"
+       y="98.103958"
+       transform="rotate(-90)"
+       id="text20"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111"><tspan
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+         id="tspan22">Timeout</tspan></text>
+    <text
+       x="146.11002"
+       y="34.919476"
+       font-size="2.94444px"
+       id="text24"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111">CON GET /config <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan13">[MsgID=0x1234, Token=0xad]</tspan></text>
+    <path
+       style="fill:none;stroke:#143d77;stroke-width:0.44111;stroke-dasharray:none;stroke-dashoffset:0"
+       d="m 101.99998,70.00002 h -1.999998 v 10 h 1.999998"
+       id="path23" />
+    <g
+       id="path26"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 105.05273,35.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path17" />
+      <g
+         id="g2">
+        <g
+           id="path13"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 186.88421,36.000019 -1.9078,1.102775 v -2.20555 z"
+             id="path14" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 184.83008,34.642578 v 2.714844 L 187.17773,36 Z m 0.29297,0.509766 1.46679,0.847656 -1.46679,0.847656 z"
+             id="path15" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="path26-5"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#42a62a;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 105.05273,79.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path43" />
+      <g
+         id="g38">
+        <g
+           id="path38"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#42a62a;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 186.88421,80.00002 -1.9078,1.102775 v -2.20555 z"
+             id="path41" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#42a62a;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 184.83008,78.642578 v 2.714844 L 187.17773,80 Z m 0.29297,0.509766 1.46679,0.847656 -1.46679,0.847656 z"
+             id="path42" />
+        </g>
+      </g>
+    </g>
+    <text
+       x="146.04877"
+       y="78.919479"
+       font-size="2.94444px"
+       id="text31-3"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#42a62a;fill-opacity:1;stroke-width:1.11111">CON POST /sensor <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan17">[MsgID=0x1235]</tspan></text>
+    <text
+       x="146.02528"
+       y="41.919476"
+       font-size="2.94444px"
+       id="text34"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111">ACK <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan14">[MsgID=0x1234]</tspan></text>
+    <g
+       id="path34"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 106.05273,42.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path22" />
+      <g
+         id="g18">
+        <g
+           id="path18"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 105.22123,43.000019 1.9078,-1.102775 v 2.20555 z"
+             id="path19" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="M 107.27539,41.642578 104.92773,43 l 2.34766,1.357422 z m -0.29297,0.509766 v 1.695312 L 105.51563,43 Z"
+             id="path20" />
+        </g>
+      </g>
+    </g>
+    <path
+       d="M 104.99998,28.220721 V 95.00002"
+       id="path10"
+       style="font-size:3.77px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.440972" />
+    <path
+       d="M 187.22221,28.220721 V 95.00002"
+       id="path11"
+       style="font-size:3.77px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:none;stroke:#143d77;stroke-width:0.440972" />
+    <text
+       x="146.02528"
+       y="48.919476"
+       font-size="2.94444px"
+       id="text1"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111">CON 2.05 Content<tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan12">[MsgID=0x23a5, Token=0xad]</tspan></text>
+    <g
+       id="path3"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 106.05273,49.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path29" />
+      <g
+         id="g23">
+        <g
+           id="path25"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 105.22123,50.000019 1.9078,-1.102775 v 2.20555 z"
+             id="path27" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="M 107.27539,48.642578 104.92773,50 l 2.34766,1.357422 z m -0.29297,0.509766 v 1.695312 L 105.51563,50 Z"
+             id="path28" />
+        </g>
+      </g>
+    </g>
+    <text
+       x="146.02528"
+       y="55.919476"
+       font-size="2.94444px"
+       id="text3"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111">ACK <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan15">[MsgID=0x23a5]</tspan></text>
+    <g
+       id="path12"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 104.92773,56.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path33" />
+      <g
+         id="g30">
+        <g
+           id="path30"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 186.75891,57.000019 -1.9078,1.102775 v -2.20555 z"
+             id="path31" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 184.70312,55.642578 v 2.714844 L 187.05273,57 Z m 0.29493,0.509766 1.46679,0.847656 -1.46679,0.847656 z"
+             id="path32" />
+        </g>
+      </g>
+    </g>
+    <text
+       x="146.11002"
+       y="68.919479"
+       font-size="2.94444px"
+       id="text16"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111">CON POST /sensor <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan16">[MsgID=0x1235]</tspan></text>
+    <g
+       id="path16"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill-opacity:0;stroke-dasharray:1.32333, 1.32333;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 105.05272,70.000019 h 71"
+         id="path36" />
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;stroke-dasharray:1.32333, 1.32333;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 105.05273,69.779297 v 0.441406 h 1.32422 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64843,0 v 0.441406 h 1.32227 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32226 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32227 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32226 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32227 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32421 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64843,0 v 0.441406 h 1.32227 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32226 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32227 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32226 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32227 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64648,0 v 0.441406 H 167.25 v -0.441406 z m 2.64649,0 v 0.441406 h 1.32421 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z m 2.64648,0 v 0.441406 h 1.32422 v -0.441406 z"
+         id="path37" />
+      <g
+         id="g34">
+        <path
+           style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+           d="m 174.88477,68.521484 -0.31055,0.310547 1.16797,1.167969 -1.16797,1.167969 0.31055,0.310547 1.16796,-1.167969 1.16797,1.167969 0.31055,-0.310547 L 176.36328,70 l 1.16797,-1.167969 -0.31055,-0.310547 -1.16797,1.167969 z"
+           id="path35" />
+      </g>
+    </g>
+    <text
+       x="146.02528"
+       y="85.919479"
+       font-size="2.94444px"
+       id="text21"
+       style="font-size:3.1358px;font-family:FreeSans, Arial, sans-serif;text-anchor:middle;fill:#143d77;stroke-width:1.11111">ACK <tspan
+   style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:FreeSans, Arial, sans-serif;-inkscape-font-specification:'FreeSans, Arial, sans-serif Italic'"
+   id="tspan18">[MsgID=0x1235]</tspan></text>
+    <g
+       id="path21"
+       style="opacity:1">
+      <path
+         style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+         d="m 106.05273,86.779297 v 0.441406 h 81 v -0.441406 z"
+         id="path47" />
+      <g
+         id="g44">
+        <g
+           id="path44"
+           style="opacity:1">
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="m 105.22123,87.00002 1.9078,-1.102775 v 2.20555 z"
+             id="path45" />
+          <path
+             style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#143d77;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+             d="M 107.27539,85.642578 104.92773,87 l 2.34766,1.357422 z m -0.29297,0.509766 v 1.695312 L 105.51563,87 Z"
+             id="path46" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
